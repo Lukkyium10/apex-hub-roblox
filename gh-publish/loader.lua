@@ -1,6 +1,6 @@
 -- Apex Hub loader: 24h key gate + obfuscated payload fetch/decode/run
-local URL = "https://raw.githubusercontent.com/USERNAME/REPO/main/gh-publish/payload.dat"
-local GATE_URL = "https://linkvertise.com/USER/apex-hub"
+local URL = "https://raw.githubusercontent.com/Lukkyium10/apex-hub-roblox/main/gh-publish/payload.dat"
+local GATE_URL = "https://link-target.net/11148338/FuzBUtdqTtWO"
 local N = 126
 local KEY = "apex-0f9c-k3y"
 local SALT = "apex-hub-gate-2026"
